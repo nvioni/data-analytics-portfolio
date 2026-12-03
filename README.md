@@ -86,7 +86,33 @@ Ejercicio desarrollado con asistencia de IA y datos simulados.
 📊 [Ver proyecto completo — Análisis logístico con SQL](./analisis-logistico-sql/)
 
 
-### 04. Apple Music Charts — Data Analytics
+### 04. Business Intelligence — Análisis de ventas en E-commerce
+
+**Proyecto Final Integrador | Talent Tech | 2025**
+
+Diseño y desarrollo de un dashboard interactivo para el análisis comercial de un e-commerce, utilizando Google Sheets y Looker Studio.
+
+El proyecto contempla el análisis de 3.000 transacciones,
+326 clientes y 38 productos.
+
+**Principales actividades:**
+
+- Preparación, organización e integración de datos.
+- Construcción de indicadores de gestión (KPIs).
+- Análisis de ventas por categoría, región y producto.
+- Análisis de evolución mensual de ventas.
+- Identificación de los productos más vendidos.
+- Análisis de preferencias de medios de pago.
+- Implementación de filtros interactivos.
+- Evaluación de calidad y ética de datos.
+- Data storytelling y mejora de visualizaciones.
+
+**Tecnologías:** Looker Studio, Google Sheets y Excel.
+
+📊 [Ver proyecto completo — Dashboard de E-commerce](./bi-ecommerce-looker-studio/)
+
+
+### 05. Apple Music Charts — Data Analytics
 
 **Proyecto personal en desarrollo**
 
