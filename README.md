@@ -1,0 +1,105 @@
+
+# Noelia Vioni
+
+### Data Analytics | Business Intelligence | Finanzas | GenAI
+
+## Sobre mí
+
+Soy Contadora Pública graduada de la Universidad de Buenos Aires (UBA) y estudiante de la Licenciatura en Análisis de Sistemas.
+
+Cuento con una sólida trayectoria en análisis de información económica y financiera, presupuestos, control de gestión y mejora de procesos.
+
+Mi objetivo profesional es combinar la experiencia de negocio con la tecnología, el análisis de datos y la inteligencia artificial para transformar información en decisiones estratégicas.
+
+## Tecnologías y herramientas
+
+| Área | Conocimientos |
+|---|---|
+| Análisis de datos | SQL, Python, Excel avanzado |
+| Business Intelligence | Power BI, Looker Studio, Google Sheets |
+| Bases de datos | SQL Server, MySQL |
+| Inteligencia Artificial | IA generativa y automatización |
+| Desarrollo web | HTML, CSS, JavaScript |
+| Control de versiones | GitHub |
+| Despliegue de aplicaciones | Render |
+| Calidad de software | Testing Manual, Jira |
+
+## Proyectos destacados
+
+### 01. SynTeB — Transformación digital empresarial
+
+**Proyecto académico grupal | Universidad de Buenos Aires | 2026**
+
+Proyecto de consultoría tecnológica orientado a mejorar la gestión operativa de una empresa del sector alimenticio.
+
+Principales actividades del proyecto:
+
+- Análisis de procesos y requerimientos del negocio.
+- Evaluación comparativa de proveedores tecnológicos.
+- Elaboración de matrices de evaluación ponderadas.
+- Proyección de costos a 36 meses.
+- Análisis de alternativas económicas y funcionales.
+- Visualización de indicadores y gráficos comparativos.
+- Desarrollo de un portal web de presentación de resultados.
+
+**Tecnologías:** Excel, HTML, CSS, JavaScript, GitHub y Render.
+
+### 02. Inteligencia Artificial aplicada a la gestión empresarial
+
+**Prototipo académico de asistente virtual | 2026**
+
+Diseño de una propuesta de IA generativa orientada a facilitar el análisis económico y financiero de una organización.
+
+- Análisis de costos y gastos.
+- Evaluación de márgenes.
+- Cálculo del punto de equilibrio.
+- Simulación de escenarios económicos.
+- Consultas en lenguaje natural.
+- Validación de resultados y supervisión humana.
+
+Prototipo desarrollado con datos ficticios para fines demostrativos.
+
+### 03. Apple Music Charts — Data Analytics
+
+**Proyecto personal en desarrollo**
+
+Aplicación orientada a la obtención, procesamiento y visualización de datos de rankings musicales.
+
+- Consumo de fuentes de datos externas.
+- Procesamiento de información en formato JSON.
+- Visualización de rankings.
+- Comparación de posiciones.
+- Seguimiento histórico de indicadores.
+
+**Tecnologías:** Node.js, JavaScript, JSON y APIs.
+
+## Formación académica
+
+- Licenciatura en Análisis de Sistemas — UBA (en curso).
+- Contadora Pública — UBA.
+
+## Formación complementaria
+
+- Business Intelligence con Google Sheets y Looker Studio.
+- Power BI.
+- SQL y Python.
+- Testing Manual.
+
+## Competencias profesionales
+
+- Pensamiento analítico.
+- Análisis económico y financiero.
+- Elaboración de presupuestos y proyecciones.
+- Visualización de información.
+- Validación y control de calidad.
+- Resolución de problemas.
+- Mejora continua de procesos.
+
+## Contacto
+
+- Buenos Aires, Argentina.
+- [LinkedIn](https://www.linkedin.com/in/noelia-vioni-a10a4722/)
+
+---
+
+*Portfolio profesional en actualización continua. La información confidencial de los proyectos empresariales se mantiene protegida.*
