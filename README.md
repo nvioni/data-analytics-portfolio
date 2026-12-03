@@ -65,7 +65,28 @@ Prototipo desarrollado con datos ficticios para fines demostrativos.
 🤖 [Ver proyecto completo — Asistente de análisis económico](./asistente-economico-ia/)
 
 
-### 03. Apple Music Charts — Data Analytics
+### 03. Data Analytics — Análisis de costos e ingresos logísticos
+
+**Proyecto demostrativo | 2026**
+
+Análisis de 528 registros simulados de envíos para evaluar la evolución de costos, ingresos y rentabilidad de una operación logística.
+
+- Procesamiento y análisis de datos mediante SQL.
+- Construcción de indicadores de gestión (KPIs).
+- Análisis de variaciones mensuales.
+- Evaluación de márgenes de contribución.
+- Proyección de costos mediante promedios móviles.
+- Validación de la precisión del pronóstico.
+- Visualización e interpretación de resultados.
+
+**Tecnologías:** SQL, SQLite, Python y Matplotlib.
+
+Ejercicio desarrollado con asistencia de IA y datos simulados.
+
+📊 [Ver proyecto completo — Análisis logístico con SQL](./analisis-logistico-sql/)
+
+
+### 04. Apple Music Charts — Data Analytics
 
 **Proyecto personal en desarrollo**
 
