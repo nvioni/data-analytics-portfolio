@@ -62,6 +62,9 @@ Diseño de una propuesta de IA generativa orientada a facilitar el análisis eco
 
 Prototipo desarrollado con datos ficticios para fines demostrativos.
 
+🤖 [Ver proyecto completo — Asistente de análisis económico](./asistente-economico-ia/)
+
+
 ### 03. Apple Music Charts — Data Analytics
 
 **Proyecto personal en desarrollo**
