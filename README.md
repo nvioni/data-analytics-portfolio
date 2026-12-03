@@ -44,6 +44,9 @@ Principales actividades del proyecto:
 
 **Tecnologías:** Excel, HTML, CSS, JavaScript, GitHub y Render.
 
+📊 [Ver proyecto completo — Análisis y proyección de costos](./evaluacion-economica/)
+
+
 ### 02. Inteligencia Artificial aplicada a la gestión empresarial
 
 **Prototipo académico de asistente virtual | 2026**
