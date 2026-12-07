@@ -143,6 +143,32 @@ Proyecto práctico desarrollado con datos simulados y asistencia de IA.
 
 📂 [Ver documentación, metodología y resultados](./logistics-performance-forecasting/)
 
+
+### 06. QA Manual & Software Testing — Demoblaze
+
+**Trabajo Práctico Integrador de Testing | 2023**
+
+Evaluación funcional de una plataforma de e-commerce, con foco en la calidad del software, la validación de requerimientos y la detección de defectos.
+
+**Principales actividades:**
+
+- Elaboración del plan y estrategia de pruebas.
+- Análisis de historias de usuario y criterios de aceptación.
+- Aplicación de técnicas de caja negra.
+- Diseño y ejecución de 17 casos de prueba.
+- Validación del formulario de contacto y del proceso de compra.
+- Detección y documentación de 7 bugs.
+- Clasificación de defectos por severidad y prioridad.
+- Elaboración de métricas de calidad.
+- Documentación de evidencias y resultados.
+- Introducción a la automatización con Selenium IDE.
+
+**Herramientas y metodologías:** QA Manual, Selenium IDE, Scrum, pruebas funcionales, tablas de decisión y Bug Reporting.
+
+Proyecto original de formación, reorganizado y anonimizado para su publicación profesional.
+
+🔍 [Ver proyecto completo — QA Manual Demoblaze](./qa-manual-demoblaze/)
+
 ### 07. Apple Music Charts — Data Analytics
 
 **Proyecto personal en desarrollo**
