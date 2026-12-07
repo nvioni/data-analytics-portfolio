@@ -1,0 +1,18 @@
+﻿id,historia,titulo,tipo_reclasificado,pasos_resumidos,resultado_esperado,resultado_observado,estado_reconstruido,bug_id,pagina_evidencia_original
+C001,US01,Contacto sin mensaje,Negativo,Abrir Contact; completar nombre y correo de prueba; dejar mensaje vacío; Send Message,Advertencia de campos obligatorios,Mensaje aceptado,Fallido,B0002C0001,15
+C002,US01,Contacto sin correo,Negativo,Abrir Contact; completar nombre y mensaje; dejar correo vacío; Send Message,Advertencia de campos obligatorios,Mensaje aceptado,Fallido,B0002C0002,16
+C003,US01,Contacto sin nombre,Negativo,Abrir Contact; completar correo de prueba y mensaje; dejar nombre vacío; Send Message,Advertencia de campos obligatorios,Mensaje aceptado,Fallido,B0002C0003,16
+C004,US01,Contacto sin nombre ni correo,Negativo,Abrir Contact; completar solo mensaje; Send Message,Advertencia de campos obligatorios,Mensaje aceptado,Fallido,B0002C0004,17
+C005,US01,Contacto vacío,Negativo,Abrir Contact; dejar los tres campos vacíos; Send Message,Advertencia de campos obligatorios,Mensaje aceptado,Fallido,B0002C0005,18
+C006,US01,Contacto completo,Positivo,"Abrir Contact; completar nombre, correo de prueba y mensaje; Send Message",Confirmación del envío,Mensaje aceptado,Exitoso,,18
+C007,US01,Correo con formato inválido,Negativo,Abrir Contact; completar nombre y mensaje; ingresar texto sin arroba en correo; Send Message,Rechazar correo inválido,Mensaje aceptado,Fallido,B0002C0006,19
+D001,US02,Carrito vacío,Positivo,Ingresar al sitio con carrito vacío; abrir Cart,Carrito sin productos,Carrito vacío,Exitoso,,20
+D002,US02,Agregar producto,Positivo,Abrir detalle de un producto; Add to cart,Alerta Product added,Alerta Product added,Exitoso,,20
+D003,US02,Ver carrito con producto,Positivo,Agregar producto; abrir Cart,Producto y total visibles según criterio,Producto agregado visible; demás detalles no desglosados en conclusión,Exitoso,,21
+D004,US02,Eliminar producto,Positivo,Agregar producto; abrir Cart; Delete,Producto eliminado y total actualizado,Producto eliminado; total no desglosado en conclusión,Exitoso,,22
+D005,US02,Abrir formulario de compra,Positivo,Agregar producto; abrir Cart; Place Order,Modal con campos de compra y botón Purchase,Modal visible,Exitoso,,23
+D006,US02,Compra con datos completos,Positivo,Agregar producto; Place Order; completar todos los campos con datos de prueba; Purchase,Confirmación de compra simulada,Compra confirmada,Exitoso,,23
+D007,US02,Compra sin nombre,Negativo,Agregar producto; Place Order; completar otros campos de prueba; dejar nombre vacío; Purchase,Advertencia por nombre obligatorio,Compra rechazada por nombre obligatorio,Exitoso,,24
+D008,US02,Compra con nombre y tarjeta,Positivo,Agregar producto; Place Order; completar solo nombre y tarjeta de prueba; Purchase,Confirmación de compra simulada,Compra confirmada,Exitoso,,25
+D009,US02,Compra con tarjeta no numérica,Negativo,Agregar producto; Place Order; completar nombre de prueba y texto no numérico en tarjeta; Purchase,Rechazar la compra,Compra confirmada por la interfaz demo,Fallido,B0002C0007,25
+D010,US02,Carrito vacío tras compra,Positivo,Completar compra simulada; aceptar confirmación; abrir Cart,Carrito vacío,Carrito vacío,Exitoso,,26
