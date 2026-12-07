@@ -112,7 +112,38 @@ El proyecto contempla el análisis de 3.000 transacciones,
 📊 [Ver proyecto completo — Dashboard de E-commerce](./bi-ecommerce-looker-studio/)
 
 
-### 05. Apple Music Charts — Data Analytics
+### 05. Logistics Performance & Cost Forecasting
+
+**Proyecto práctico de Business Intelligence y análisis predictivo | 2026**
+
+Desarrollo de un dashboard interactivo de dos páginas para analizar el desempeño económico y operativo de una operación logística, utilizando 528 registros simulados de envíos.
+
+**Logistics Performance**
+
+- Preparación y transformación de datos (ETL).
+- Construcción de indicadores financieros y operativos.
+- Análisis de ingresos, costos y márgenes.
+- Comparación de operadores y zonas geográficas.
+- Implementación de filtros interactivos.
+- Interpretación de resultados y recomendaciones de negocio.
+
+**Cost Forecasting & Model Validation**
+
+- Pronóstico de costos mediante promedio móvil de tres meses.
+- Comparación de costos observados y pronosticados.
+- Evaluación de precisión mediante MAE y MAPE.
+- Identificación de limitaciones del modelo.
+- Propuesta de métodos alternativos de pronóstico.
+
+**Tecnologías:** Looker Studio, Google Sheets y campos calculados.
+
+Proyecto práctico desarrollado con datos simulados y asistencia de IA.
+
+📊 [Explorar dashboard interactivo](https://datastudio.google.com/reporting/594c2d63-19e5-489f-b4b0-8424ad5836a7)
+
+📂 [Ver documentación, metodología y resultados](./logistics-performance-forecasting/)
+
+### 07. Apple Music Charts — Data Analytics
 
 **Proyecto personal en desarrollo**
 
