@@ -144,30 +144,71 @@ Proyecto práctico desarrollado con datos simulados y asistencia de IA.
 📂 [Ver documentación, metodología y resultados](./logistics-performance-forecasting/)
 
 
-### 06. QA Manual & Software Testing — Demoblaze
 
-**Trabajo Práctico Integrador de Testing | 2023**
+## 06. QA Manual & Automation — Demoblaze
 
-Evaluación funcional de una plataforma de e-commerce, con foco en la calidad del software, la validación de requerimientos y la detección de defectos.
+**Software Quality Assurance | 2023–2026**
 
-**Principales actividades:**
+Proyecto integral de testing funcional sobre una
+plataforma de comercio electrónico, que demuestra
+la evolución desde QA Manual hacia QA Automation.
 
-- Elaboración del plan y estrategia de pruebas.
-- Análisis de historias de usuario y criterios de aceptación.
-- Aplicación de técnicas de caja negra.
+### QA Manual — 2023
+
 - Diseño y ejecución de 17 casos de prueba.
-- Validación del formulario de contacto y del proceso de compra.
-- Detección y documentación de 7 bugs.
-- Clasificación de defectos por severidad y prioridad.
-- Elaboración de métricas de calidad.
-- Documentación de evidencias y resultados.
-- Introducción a la automatización con Selenium IDE.
+- Identificación y documentación de 7 defectos.
+- Pruebas funcionales positivas y negativas.
+- Elaboración de reportes de defectos.
+- Uso de Selenium IDE.
 
-**Herramientas y metodologías:** QA Manual, Selenium IDE, Scrum, pruebas funcionales, tablas de decisión y Bug Reporting.
+### QA Automation — 2026
 
-Proyecto original de formación, reorganizado y anonimizado para su publicación profesional.
+Automatización de escenarios funcionales utilizando
+Python, Selenium WebDriver y Pytest.
 
-🔍 [Ver proyecto completo — QA Manual Demoblaze](./qa-manual-demoblaze/)
+- 13 casos de prueba automatizados.
+- Arquitectura Page Object Model (POM).
+- Fixtures y funciones reutilizables.
+- Pruebas parametrizadas (Data-Driven Testing).
+- Pruebas End-to-End (E2E).
+- Capturas automáticas ante fallos.
+- Generación de reportes HTML.
+- Debugging y refactorización.
+
+### Resultados
+
+| Indicador | Resultado |
+|---|---:|
+| Pruebas manuales | 17 |
+| Pruebas automatizadas | 13 |
+| Passed | 6 |
+| Failed | 7 |
+| Defectos originales reproducidos | 7 de 7 |
+| Fallos técnicos en ejecución final | 0 |
+| Tiempo de ejecución | 135,14 segundos |
+
+Los siete casos fallidos corresponden a defectos
+funcionales reproducidos según los criterios de
+aceptación definidos.
+
+### Valor del proyecto
+
+El proyecto demuestra la capacidad de transformar
+escenarios de testing manual en pruebas automatizadas,
+manteniendo la trazabilidad de los defectos,
+mejorando la reutilización del código y facilitando
+el mantenimiento de las pruebas.
+
+### Tecnologías
+
+Python · Selenium WebDriver · Selenium IDE · Pytest ·
+Pytest HTML · Page Object Model · Git · GitHub
+
+### Acceso a los proyectos
+
+- [QA Manual — Documentación y casos de prueba](./qa-manual-demoblaze/)
+- [QA Automation — Código fuente y documentación](https://github.com/nvioni/qa-automation-demoblaze)
+
 
 ### 07. Apple Music Charts — Data Analytics
 
